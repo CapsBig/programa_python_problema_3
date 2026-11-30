@@ -35,7 +35,7 @@ def main():
         ["ART003", "Monitor 24 pulgadas", 5, 10],
         ["ART004", "Cable HDMI 2m", 3, 30],
         ["ART005", "Disco SSD 1TB", 4, 12],
-        ["ART006", "Audífonos USB", 1, 10],
+        ["ART006", "Audífonos USB", 10, 10],
     ]
 
     mostrar_informe_reabastecimiento(matriz_inventario)

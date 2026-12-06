@@ -1,7 +1,8 @@
 # Fase 5 - Evaluación Final POA
-# Curso: Fundamentos de Programación (213022)
+# Curso: Fundamentos de Programación 213022 - 1064
 # Problema 3: Determinación de reabastecimiento de inventario
-
+# El Problema 3 consiste en desarrollar una herramienta en Python para gestionar un inventario almacenado en una matriz con el formato: código, nombre, stock actual y stock mínimo requerido.
+#El objetivo es determinar qué artículos necesitan reabastecimiento y calcular la cantidad exacta a pedir.
 
 def calcular_cantidad_pedir(stock_actual, stock_minimo):
     if stock_actual < stock_minimo:
